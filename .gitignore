@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Generated reports / local output
+out/
+export-explorer-output/
+report.json
+report.html
+
+# OS
+.DS_Store
+Thumbs.db
